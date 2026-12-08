@@ -17,52 +17,9 @@ TZNAME:MST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:glendale-placement-2026-11-23@arizona-bulk-trash
-DTSTAMP:20261208T035649Z
-LAST-MODIFIED:20261208T035649Z
-DTSTART;TZID=America/Phoenix:20261119T080000
-DTEND;TZID=America/Phoenix:20261119T090000
-SUMMARY:Glendale bulk trash — placement opens (Section 4)
-DESCRIPTION:Section 4 collection week: 2026-11-23 to 2026-11-27. Earliest p
- lacement is Thursday. All items must be out by 6:00 AM Monday\, BEFORE the
-  8 AM calendar event. Confirm your street is Section 4. Official source: h
- ttps://www.glendaleaz.gov/Community/City-Services/Trash-and-Recycling/Bulk
- -Trash
-URL:https://www.glendaleaz.gov/Community/City-Services/Trash-and-Recycling/
- Bulk-Trash
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Glendale bulk trash — placement opens (Section 4)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:glendale-collection-2026-11-23@arizona-bulk-trash
-DTSTAMP:20261208T035649Z
-LAST-MODIFIED:20261208T035649Z
-DTSTART;TZID=America/Phoenix:20261123T080000
-DTEND;TZID=America/Phoenix:20261123T090000
-SUMMARY:Glendale bulk trash — collection week (Section 4)
-DESCRIPTION:Official section 4 collection week: 2026-11-23 to 2026-11-27. C
- ollection day and hour are not guaranteed. Placement deadline: 6 AM Monday
-  (before this 8 AM display slot). Official source: https://www.glendaleaz.
- gov/Community/City-Services/Trash-and-Recycling/Bulk-Trash
-URL:https://www.glendaleaz.gov/Community/City-Services/Trash-and-Recycling/
- Bulk-Trash
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Glendale bulk trash — collection week (Section 4)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:glendale-placement-2026-12-28@arizona-bulk-trash
-DTSTAMP:20261208T035649Z
-LAST-MODIFIED:20261208T035649Z
+DTSTAMP:20261208T142303Z
+LAST-MODIFIED:20261208T142303Z
 DTSTART;TZID=America/Phoenix:20261224T080000
 DTEND;TZID=America/Phoenix:20261224T090000
 SUMMARY:Glendale bulk trash — placement opens (Section 4)
@@ -83,8 +40,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:glendale-collection-2026-12-28@arizona-bulk-trash
-DTSTAMP:20261208T035649Z
-LAST-MODIFIED:20261208T035649Z
+DTSTAMP:20261208T142303Z
+LAST-MODIFIED:20261208T142303Z
 DTSTART;TZID=America/Phoenix:20261228T080000
 DTEND;TZID=America/Phoenix:20261228T090000
 SUMMARY:Glendale bulk trash — collection week (Section 4)
